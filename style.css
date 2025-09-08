@@ -1,0 +1,65 @@
+/* Título estilizado */
+.titulo-revisao {
+    text-align: center;
+    font-size: 2.2em;
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+/* Estilo para o menu */
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.menu-fotos {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.menu-foto-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu-foto {
+    width: 120px;
+    height: auto;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    margin-bottom: 8px;
+}
+
+.menu-nome {
+    font-size: 1.1em;
+    color: #444;
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+}
+
+.menu-botoes {
+    display: flex;
+    gap: 20px;
+}
+
+.menu-btn {
+    padding: 10px 24px;
+    background: #333;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    border: none;
+    transition: background 0.2s;
+}
+
+.menu-btn:hover {
+    background: #555;
+}
